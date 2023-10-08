@@ -1,5 +1,3 @@
-Welcome to the test wiki!
-
  User:Can you identify any anomalies or unusual patterns in my dataset during your analysis? AI:Some anomalies are related to Pitman Right Temperature High and Flywheel Speed, particularly on the dates 26th, 27th, 28th, 11th, and 7th of August
  User:What could be the underlying reasons for the anomalies in Main Pitman Temperature ? AI:The Main Pitman Temperature exhibited an increasing trend, while there was a sudden drop in Flywheel Speed observed on the 7th of August
  User:How much time was spent on forging activities during the months of June, July, and August AI:based on the data we've received, our algorithm estimates that there were 190 hours of running time in June, 280 hours in July, and 241 hours in August.
